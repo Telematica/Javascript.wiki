@@ -1,4 +1,4 @@
-### 🟢 Introduction to JavaScript
+🟢 Introduction to JavaScript
     🟢 What is JavaScript?
     🟢 History of JavaScript
     🟢 JavaScript Versions
